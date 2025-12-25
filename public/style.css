@@ -1,0 +1,17 @@
+body {
+    font-family: Arial;
+    background-color: #fce4ec;
+    text-align: center;
+}
+
+input, textarea {
+    width: 250px;
+    padding: 8px;
+}
+
+button {
+    padding: 8px 15px;
+    background-color: hotpink;
+    color: white;
+    border: none;
+}
